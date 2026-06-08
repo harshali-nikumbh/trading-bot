@@ -37,7 +37,6 @@ def place_order(symbol, side, order_type, quantity, price=None):
                 timeInForce="GTC"
             )
 
-        logging.info(order)
         logging.info(f"Order placed successfully: {order}")
 
         return order
